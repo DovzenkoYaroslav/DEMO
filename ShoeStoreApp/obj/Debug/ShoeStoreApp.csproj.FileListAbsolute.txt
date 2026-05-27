@@ -1,0 +1,11 @@
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.exe.config
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.exe
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\bin\Debug\ShoeStoreApp.pdb
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.AssemblyReference.cache
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.LoginForm.resources
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.MainForm.resources
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.Properties.Resources.resources
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.GenerateResource.cache
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.csproj.CoreCompileInputs.cache
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.exe
+C:\Users\yrik9\source\repos\ShoeStoreApp\ShoeStoreApp\obj\Debug\ShoeStoreApp.pdb

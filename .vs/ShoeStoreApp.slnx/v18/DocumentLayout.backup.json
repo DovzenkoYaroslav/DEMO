@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NEWDEMO\\ShoeStoreApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|d:\\newdemo\\shoestoreapp\\shoestoreapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|D:\\NEWDEMO\\ShoeStoreApp\\shoestoreapp\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A39CFA9C-C453-4640-B236-0C6F514C5E63}|ShoeStoreApp\\ShoeStoreApp.csproj|solutionrelative:shoestoreapp\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\Program.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\Program.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\Program.cs",
+              "RelativeToolTip": "ShoeStoreApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:45:45.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\MainForm.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ShoeStoreApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:41:29.401Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\LoginForm.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ShoeStoreApp\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:38:37.358Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\MainForm.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\MainForm.cs",
+              "RelativeToolTip": "ShoeStoreApp\\MainForm.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAiwHwAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:38:20.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\LoginForm.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\LoginForm.cs",
+              "RelativeToolTip": "ShoeStoreApp\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:37:27.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\DatabaseHelper.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\DatabaseHelper.cs",
+              "RelativeToolTip": "ShoeStoreApp\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:36:46.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\UserSession.cs",
+              "RelativeDocumentMoniker": "ShoeStoreApp\\UserSession.cs",
+              "ToolTip": "D:\\NEWDEMO\\ShoeStoreApp\\ShoeStoreApp\\UserSession.cs",
+              "RelativeToolTip": "ShoeStoreApp\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T13:36:37.527Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
